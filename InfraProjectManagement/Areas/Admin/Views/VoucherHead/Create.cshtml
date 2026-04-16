@@ -1,0 +1,25 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.VoucherHeadModel
+
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+@using (Html.BeginForm("Create", "VoucherHead", FormMethod.Post, new { id = "empform", enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="row">
+        <!-- Column 1 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="FirstName">Head Name</label>
+                @Html.TextBoxFor(model => model.HeadName, new { @class = "required form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.HeadName, "", new { @class = "text-danger" })
+            </div>
+        </div>
+    </div>
+    <button type="submit" class="btn btn-primary">@ViewBag.Button</button>
+    <a href="@Url.Action("Index", "VoucherHead")" class="btn btn-secondary">Cancel</a>
+
+    @Html.HiddenFor(m => m.Id)
+}

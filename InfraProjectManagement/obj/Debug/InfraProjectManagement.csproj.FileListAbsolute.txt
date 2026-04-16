@@ -1,0 +1,380 @@
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll.config
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.pdb
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe.config
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.rsp
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe.config
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.rsp
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.AppContext.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Console.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Http.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Sockets.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.ValueTuple.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe.config
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.rsp
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\WebActivatorEx.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\WebGrease.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.pdb
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.pdb
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.pdb
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.pdb
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.AssemblyReference.cache
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.CoreCompileInputs.cache
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraPro.25680995.Up2Date
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.dll
+C:\Users\admin 1\source\repos\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll.config
+D:\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe.config
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.rsp
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe.config
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.rsp
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Managed.Core.targets
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.AppContext.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Collections.Immutable.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Console.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Globalization.Calendars.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Http.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Sockets.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Reflection.Metadata.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.ValueTuple.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XmlDocument.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe.config
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.rsp
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe
+D:\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe.config
+D:\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.Web.Infrastructure.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\WebActivatorEx.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\WebGrease.dll
+D:\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.xml
+D:\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.pdb
+D:\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.AssemblyReference.cache
+D:\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.CoreCompileInputs.cache
+D:\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraPro.25680995.Up2Date
+D:\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.dll
+D:\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll.config
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe.config
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.rsp
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe.config
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.rsp
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Managed.Core.targets
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.AppContext.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Collections.Immutable.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Console.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Globalization.Calendars.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Http.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Sockets.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Reflection.Metadata.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.ValueTuple.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XmlDocument.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe.config
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.rsp
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe.config
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.Web.Infrastructure.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\WebActivatorEx.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\WebGrease.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.pdb
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.AssemblyReference.cache
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.CoreCompileInputs.cache
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraPro.25680995.Up2Date
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.dll
+D:\LNT\18032025\InfraProjectManagement (3)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll.config
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\InfraProjectManagement.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.exe.config
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csc.rsp
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.exe.config
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\csi.rsp
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.AppContext.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Console.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Http.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Net.Sockets.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.ValueTuple.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.exe.config
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\vbc.rsp
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\WebActivatorEx.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\WebGrease.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\EntityFramework.SqlServer.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Helpers.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Mvc.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Optimization.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.Razor.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Deployment.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\System.Web.WebPages.Razor.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Newtonsoft.Json.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Abstractions.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Container.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Unity.Mvc.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Antlr3.Runtime.pdb
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.AssemblyReference.cache
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.csproj.CoreCompileInputs.cache
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraPro.25680995.Up2Date
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.dll
+C:\Users\dell\Downloads\InfraProjectManagement (2)\InfraProjectManagement\InfraProjectManagement\obj\Debug\InfraProjectManagement.pdb

@@ -1,0 +1,90 @@
+﻿@using InfraProjectManagement.Areas.Admin.Models
+@model InfraProjectManagement.Areas.Admin.Models.DashboardModel
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Dashboard";
+}
+<style>
+    .card-header {
+        padding: .75rem 1.25rem;
+        margin-bottom: 0;
+        background-color: #5a5c69;
+        border-bottom: 1px solid #e3e6f0;
+    }
+</style>
+<h1>Dashboard</h1>
+<p>Welcome to your dashboard! Here you can see an overview of your application.</p>
+
+<div class="row">
+
+    @if (ViewBag.role != null && (Convert.ToInt32(ViewBag.role) == Convert.ToInt32(Enums.Roles.Admin) ||
+         Convert.ToInt32(ViewBag.role) == Convert.ToInt32(Enums.Roles.Manager)))
+    {
+
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">Employees</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.TotalUsers</h5>
+                    <p class="card-text">Total number of employees.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">Projects</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.TotalProjects</h5>
+                    <p class="card-text">Total number of projects.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-header">Inprogress</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.InProgressProjects</h5>
+                    <p class="card-text">Inprogress projects.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-3">
+            <div class="card text-white bg-info mb-3">
+                <div class="card-header">Completed</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.CompletedProjects</h5>
+                    <p class="card-text">Completed Projects.</p>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">Assigned Projects</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.TotalProjects</h5>
+                    <p class="card-text">Total number of projects.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">Credit Amount</div>
+                <div class="card-body">
+                    <h5 class="card-title">@Model.TotalCreditAmount.ToString().Replace(".00","")</h5>
+                    <p class="card-text">Total amount credit.</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+

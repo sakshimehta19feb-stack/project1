@@ -1,0 +1,389 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.VoucherLog
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Daily Voucher Entry";
+    //var TransactionHead = new InfraProjectManagement.Areas.Admin.Models.Enums();
+}
+
+<h2>@ViewBag.Title</h2>
+
+@using (Html.BeginForm("Create", "DailyVoucharLogEntry", FormMethod.Post, new { id = "voucherForm", enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="row">
+        <!-- Column 1: User ID -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label>Head</label>
+                @Html.DropDownListFor(m => m.HeadId, (SelectList)ViewBag.HeadList, "Select Head", new { @class = "form-control", id = "headDropdown" })
+                @Html.ValidationMessageFor(model => model.HeadId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <!-- Column 2: Description -->
+        <div class="col-md-6">
+            <div class="form-group">
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row" id="advanceFields" @*style="display:none;"*@>
+        <!-- Project, Amount, Date -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label>Project</label>
+                @Html.DropDownListFor(m => m.ProjectId, (SelectList)ViewBag.ProjectList, "Select Project", new { id = "projectDropdown", @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.ProjectId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="employee">
+            <div class="form-group">
+                <label>Employee</label>
+                @Html.DropDownListFor(m => m.UserId, (SelectList)ViewBag.EmployeeList, "Select Employee", new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.UserId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="divVendor">
+            <div class="form-group">
+                <label>Vendor</label>
+                @Html.DropDownListFor(m => m.VendorId, (SelectList)ViewBag.VendorList, "Select Vendor", new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.VendorId, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="divamount">
+            <div class="form-group">
+                <label>Amount</label>
+                @Html.TextBoxFor(model => model.Amount, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Amount, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="form-group">
+                <label>Mode of Payment</label>
+                @Html.DropDownListFor(model => model.PaymentMode, new List<SelectListItem>
+                {
+                    new SelectListItem { Text = "Bank", Value = "Bank" },
+                    new SelectListItem { Text = "Cash", Value = "Cash" },
+                    new SelectListItem { Text = "Cheque", Value = "Cheque" },
+                    new SelectListItem { Text = "UPI", Value = "UPI" }
+                }, "Select Mode of Payment", new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.PaymentMode, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="divBillNumber">
+            <div class="form-group">
+                <label>Bill Number</label>
+                @Html.TextBoxFor(model => model.BillNumber, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.BillNumber, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="divIgst">
+            <div class="form-group">
+                <label>IGST</label>
+                @Html.TextBoxFor(model => model.IGST, new { @class = "form-control" })
+            </div>
+        </div>
+        <div class="col-md-6" id="divCgst">
+            <div class="form-group">
+                <label>CGST</label>
+                @Html.TextBoxFor(model => model.CGST, new { @class = "form-control" })
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="VoucherDate">Date</label>
+                @Html.TextBoxFor(model => model.VoucherDate, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+                @Html.ValidationMessageFor(model => model.VoucherDate, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6" id="description">
+            <div class="form-group">
+                <label for="Description">Description</label>
+                @Html.TextBoxFor(model => model.Description, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Description, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <div class="col-md-5 document-upload" id="divDocument">
+            <div class="form-group">
+                <label for="Document">Upload Bill/Document</label>
+                <div class="input-group">
+                    <input type="file" name="documents[]" class="form-control file-input" />
+                    <button type="button" id="addDocumentBtn" class="btn btn-success">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="employeeListContainer"></div>
+    <div class="row" id="document-upload-section"></div>
+
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    @Html.HiddenFor(x => x.ProjectId)
+    @Html.HiddenFor(x => x.Id)
+}
+
+<style>
+    /* Flexbox container for document inputs */
+    .input-group {
+        display: flex;
+        align-items: center; /* Vertically center input and button */
+        justify-content: space-between; /* Ensure input and button are spaced apart */
+    }
+
+    /* Ensure file input takes available space */
+    .file-input {
+        flex: 1; /* Input takes all available space */
+        margin-right: 10px; /* Add space between input and button */
+    }
+
+    /* Styling for the buttons */
+    .remove-doc, #addDocumentBtn {
+        padding: 8px 15px;
+        font-size: 18px;
+        white-space: nowrap;
+        flex-shrink: 0; /* Prevent buttons from shrinking */
+    }
+
+    /* Keep remove button next to input, vertically aligned */
+    .remove-doc {
+        margin-left: 10px; /* Add space between the input and the button */
+    }
+
+    /* Adjust the size of the "+" button in the add document section */
+    #addDocumentBtn {
+        width: auto; /* Ensure the + button only takes necessary width */
+        margin-left: 10px; /* Space between input and button */
+    }
+
+    /* Ensure no unwanted margin on form-group */
+    .form-group {
+        margin-bottom: 0;
+    }
+
+    .form-control {
+        margin-bottom: 5px; /* Reduce bottom margin on input fields */
+    }
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        
+        $('#addDocumentBtn').click(function () {
+            var newField = `
+                 <div class="col-md-5 document-upload">
+                  <div class="form-group">
+                      <label for="Document">Select Document</label>
+                      <div class="input-group">
+                          <input type="file" name="documents[]" class="form-control" />
+                          <button type="button" class="btn btn-danger remove-doc">-</button>
+                      </div>
+                  </div>
+              </div>
+              `;
+            $('#document-upload-section').append(newField);
+        });
+
+        // Remove document upload field when "-" button is clicked
+        $(document).on('click', '.remove-doc', function () {
+            $(this).closest('.document-upload').remove();
+        });
+
+        // Hide all sections initially
+        $('#advanceFields').hide();
+        $('#imprestFields').hide();
+        //$('#employee').show();
+        //$('#description').show();
+        if ('@Model.HeadId' === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Advance)') {
+            $('#advanceFields').show();
+           /* $('#employee').show();*/
+        }
+        else if (('@Model.HeadId' === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Imprest)'
+            || '@Model.HeadId' === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Petty)'
+            || '@Model.HeadId' === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Misc)'
+            || '@Model.HeadId' === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Diesal)')) {
+            $('#advanceFields').show();
+            $('#employee').show();
+            $('#description').show();
+        } else {
+          $('#advanceFields').show();
+            $('#employee').show();
+            $('#description').show();
+            $('#divVendor').hide();
+            $('#divBillNumber').hide();
+            $('#divIgst').hide();
+            $('#divCgst').hide();
+            $('#divDocument').hide();
+        }
+        $('#headDropdown').change(function () {
+            debugger;
+            var selectedValue = $(this).val();
+            $('#document-upload-section').html('');
+            $('#employeeListContainer').html('');
+            if (selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Advance)') {
+                $('#advanceFields').show();
+                $('#divamount').show();
+                $('#employee').show();
+                $('#description').show();
+                $('#divVendor').hide();
+                $('#divBillNumber').hide();
+                $('#divIgst').hide();
+                $('#divCgst').hide();
+                $('#divDocument').hide();
+            }  else if ((selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Imprest)'
+                                         || selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Petty)'
+                                         || selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Misc)'
+                                         || selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Diesal)'))
+            {
+                $('#advanceFields').show();
+                $('#employee').show();
+                $('#description').show();
+                $('#divamount').show();
+                $('#divVendor').hide();
+                $('#divBillNumber').hide();
+                $('#divIgst').hide();
+                $('#divCgst').hide();
+                $('#divDocument').hide();
+            }
+            else  if (selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Salary)') {
+                $('#advanceFields').show();
+                $('#employee').hide();
+                $('#description').hide();
+                $('#divamount').hide();
+                $('#divVendor').hide();
+                $('#divBillNumber').hide();
+                $('#divIgst').hide();
+                $('#divCgst').hide();
+                $('#divDocument').hide();
+
+            }
+            else  if (selectedValue === '@Convert.ToInt32(InfraProjectManagement.Areas.Admin.Models.Enums.PaymentHead.Vendor)') {
+                $('#advanceFields').show();
+                $('#employee').hide();
+                $('#description').show();
+                $('#divamount').show();
+                $('#divVendor').show();
+                $('#divBillNumber').show();
+                $('#divIgst').show();
+                $('#divCgst').show();
+                $('#divDocument').show();
+            }
+
+            else {
+                $('#advanceFields').show();
+                $('#divamount').show();
+                $('#employee').show();
+                $('#description').show();
+                $('#divVendor').hide();
+                $('#divBillNumber').hide();
+                $('#divIgst').hide();
+                $('#divCgst').hide();
+                $('#divDocument').hide();
+
+            }
+        });
+
+        $('#projectDropdown').change(function () {
+            debugger;
+            var projectId = $(this).val();
+            var headid = $('#headDropdown').val();
+            if (projectId && headid === '1003') {
+                $.ajax({
+                    url: '@Url.Action("GetAllEmployeeByProject", "DailyVoucharLogEntry")',
+                    type: 'GET',
+                    data: { projectid: projectId },
+                    success: function (response) {
+                        if (response.success) {
+                            var employeeHtml = '';
+                            // Loop through the list of employees and create the HTML
+                            $.each(response.data, function (index, employee) {
+                                employeeHtml += `
+                            <div class="employee-item">
+                                <label for="EmployeeSalaries_${employee.Id}_Salary">${employee.FullName}</label>
+                                <input type="number" id="EmployeeSalaries_${employee.Id}_Salary" name="EmployeeSalaries[${index}].Salary" placeholder="Enter salary" class="form-control" step="any" min="0" maxlength="7" />
+                                <input type="hidden" name="EmployeeSalaries[${index}].EmployeeId" value="${employee.Id}" />
+                            </div>
+                        `;
+                            });
+                            $('#employeeListContainer').html(employeeHtml);
+                        } else {
+                            $('#employeeListContainer').html('<p>No employees found.</p>');
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        console.log("Error: " + status + ": " + error);
+                        console.log("Response Text: " + xhr.responseText);
+                        alert('An error occurred while fetching employees.');
+                    }
+                });
+            }
+            else if (projectId) {
+                $.ajax({
+                    url: '@Url.Action("GetAllEmployeeByProject", "DailyVoucharLogEntry")',
+                    type: 'GET',
+                    data: { projectid: projectId },
+                    success: function (response) {
+                        if (response.success) {
+                            // Clear existing options
+                            $('#UserId').empty();
+                            $('#UserId').append('<option value="">Select Employee</option>');
+
+                            // Loop through data and append options
+                            $.each(response.data, function (index, employee) {
+                                $('#UserId').append('<option value="' + employee.Id + '">' + employee.FullName + '</option>');
+                            });
+                        } else {
+                            $('#UserId').empty();
+                            $('#UserId').append('<option value="">No employees found</option>');
+                        }
+                    },
+                    error: function (xhr, status, error) {
+                        console.log("Error: " + status + ": " + error);
+                        console.log("Response Text: " + xhr.responseText);
+                        alert('An error occurred while fetching employees.');
+                    }
+                });
+            }
+          
+            else {
+                $('#employeeListContainer').html('');
+            }
+        });
+
+
+    });
+    $(document).on('input', 'input[type="number"]', function () {
+        var value = $(this).val();
+        if (value.length > 7) {
+            $(this).val(value.substring(0, 7));
+        }
+    });
+
+    $('#voucherForm').submit(function (e) {
+        var isValid = true;
+
+        // Check if all salary fields are filled
+        $('input[name^="EmployeeSalaries"]').each(function () {
+            if ($(this).val() === '') {
+                isValid = false;
+                alert('Please enter a salary for all employees.');
+                return false; // Exit the loop on first invalid field
+            }
+        });
+
+        // Prevent form submission if validation fails
+        if (!isValid) {
+            e.preventDefault();
+        }
+    });
+</script>
+
+

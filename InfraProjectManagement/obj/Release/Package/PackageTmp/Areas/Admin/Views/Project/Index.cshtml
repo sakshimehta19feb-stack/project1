@@ -1,0 +1,142 @@
+﻿@model IEnumerable<InfraProjectManagement.Areas.Admin.Models.ProjectModel>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Projects Listing";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr/>
+<a href="@Url.Action("Create", "Project")" class="btn btn-success mb-3">Add New Project</a>
+<div class="table-responsive">
+    <table id="projectsTable" class="table table-bordered" width="100%" cellspacing="0">
+        <thead class="thead-dark">
+            <tr>
+                <th>Project Name</th>
+                <th>Start Date</th>
+                <th class="d-none d-md-table-cell">End Date</th>
+                <th>Status</th>
+                <th class="d-none d-md-table-cell">Priority</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var project in Model)
+            {
+                <tr>
+                    <td>@project.Name</td>
+                    <td>@project.StartDate.ToString("yyyy-MM-dd")</td>
+                    <td class="d-none d-md-table-cell">@(project.EndDate?.ToString("yyyy-MM-dd") ?? "-")</td>
+                    <td>
+                        <select class="form-control status-dropdown" data-project-id="@project.Id">
+                            <option value="1" @(project.ProjectStatusTxt == "Under Proposal" ? "selected" : "")>Under Proposal</option>
+                            <option value="2" @(project.ProjectStatusTxt == "In Progress" ? "selected" : "")>In Progress</option>
+                            <option value="3" @(project.ProjectStatusTxt == "Completed" ? "selected" : "")>Completed</option>
+                            <option value="4" @(project.ProjectStatusTxt == "On Hold" ? "selected" : "")>On Hold</option>
+                        </select>
+                    </td>
+                    <td class="d-none d-md-table-cell">@project.PriorityTxt</td>
+                    <td>
+                        <a href="@Url.Action("Create", "Project", new { id = project.Id })" class="btn btn-primary btn-sm" title="Edit"><i class="fas fa-edit"></i></a>
+                        <a href="@Url.Action("Delete", "Project", new { id = project.Id })"
+                           class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this project?');" title="Delete">
+                            <i class="fas fa-trash"></i>
+                        </a>
+                        <a href="@Url.Action("Create", "AssignedProject", new { projectid = project.Id })" class="btn btn-secondary btn-sm" title="Assign">
+                            <i class="fas fa-user-plus"></i>
+                        </a>
+                        <a href="@Url.Action("ProjectInformation", "Project", new { projectid = project.Id })" class="btn btn-primary btn-sm" title="Details">
+                            <i class="fas fa-info-circle"></i>
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<link href="https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css" rel="stylesheet" />
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.12.1/js/jquery.dataTables.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $('#projectsTable').DataTable({
+            "responsive": true
+        });
+
+        $('.status-dropdown').change(function () {
+            var projectId = $(this).data('project-id');
+            var newStatus = $(this).val();
+            $.ajax({
+                url: '@Url.Action("UpdateStatus", "Project")',
+                type: 'POST',
+                data: {
+                    projectId: projectId,
+                    status: newStatus
+                },
+                success: function (response) {
+                    if (response.success) {
+                        alert(response.message);
+                    } else {
+                        alert('Error: ' + response.message);
+                    }
+                },
+                error: function () {
+                    alert('There was an error updating the status.');
+                }
+            });
+        });
+    });
+</script>
+
+<style>
+    /* Responsive Design Tweaks */
+    @@media (max-width: 767px) {
+        .d-none.d-md-table-cell {
+            display: none !important;
+        }
+
+        .btn {
+            font-size: 0.875rem;
+            padding: 0.25rem 0.5rem;
+        }
+
+        .status-dropdown {
+            width: 100%;
+            font-size: 0.875rem;
+        }
+    }
+
+    @@media (max-width: 425px) {
+        /* Hide specific columns on mobile */
+        .hidden-mobile {
+            display: none !important;
+        }
+        /* Enable horizontal scrolling on smaller screens */
+        .table-responsive {
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        /* Adjust button styles for mobile */
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+        /* Make table header and cell fonts smaller */
+        table th,
+        table td {
+            font-size: 0.75rem;
+        }
+        /* Adjust dropdown for better usability on small screens */
+        .status-dropdown {
+            font-size: 0.75rem;
+            padding: 0.2rem;
+            width: 100%;
+        }
+    }
+</style>
+

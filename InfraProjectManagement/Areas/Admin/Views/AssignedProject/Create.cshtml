@@ -1,0 +1,165 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.AssignProjectViewModel
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Assign Project to Employees";
+}
+<style>
+    .card {
+        margin-bottom: 20px;
+    }
+
+    .card-header {
+        font-size: 1.25rem;
+        font-weight: bold;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .list-group-item {
+        border: 1px solid #ddd;
+        margin-bottom: 5px;
+    }
+
+    #assignEmployees, #unassignEmployees {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    button:focus {
+        outline: none;
+    }
+
+    button:active {
+        transform: scale(0.98);
+    }
+
+    .btn-block {
+        display: block;
+        /* width: 100%; */
+    }
+    .mt-3 {
+        width: 174px;
+    }
+
+</style>
+
+<h2>@ViewBag.Title</h2>
+
+@using (Html.BeginForm())
+{
+    <div class="row">
+        <!-- Validation summary -->
+        <div class="col-md-12">
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        </div>
+
+        <!-- Unassigned Employees -->
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    Unassigned Employees
+                </div>
+                <div class="card-body" style="min-height: 250px;">
+                    <ul id="unassignedEmployees" class="list-group" style="max-height: 200px; overflow-y: auto;">
+                        @foreach (var employee in Model.UnassignedEmployees)
+                        {
+                            <li class="list-group-item align-items-center">
+                                <input type="checkbox" name="UnassignedEmployees" value="@employee.Id" />
+                                @employee.FullName
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Assign/Unassign Buttons -->
+        <div class="col-md-2 text-center">
+            <div class="d-flex flex-column justify-content-between" style="height: 144px; padding: 20px;">
+                <button type="button" id="assignEmployees" class="btn btn-success mb-3">Assign &gt;&gt;</button>
+                <button type="button" id="unassignEmployees" class="btn btn-danger">Unassign &lt;&lt;</button>
+            </div>
+        </div>
+
+        <!-- Assigned Employees -->
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-header bg-warning text-dark">
+                    Assigned Employees
+                </div>
+                <div class="card-body" style="min-height: 250px;">
+                    <ul id="assignedEmployees" class="list-group" style="max-height: 200px; overflow-y: auto;">
+                        @foreach (var employee in Model.AssignedEmployees)
+                        {
+                            <li class="list-group-item align-items-center">
+                                <input type="checkbox" name="AssignedEmployees" value="@employee.Id" checked />
+                                @employee.FullName
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-3">
+        <button type="submit" class="btn btn-primary btn-block">Save Assignments</button>
+    </div>
+}
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function () {
+        // Assign employees
+        $('#assignEmployees').click(function () {
+
+            var selectedEmployees = $('#unassignedEmployees input:checked');
+
+            // Check if at least one employee is selected for assignment
+            if (selectedEmployees.length === 0) {
+                alert('Please select at least one employee to assign.');
+                return;  // Exit the function, do not proceed with the assignment
+            }
+            $('#unassignedEmployees input:checked').each(function () {
+                var employeeId = $(this).val();
+                var employeeName = $(this).parent().text().trim();
+
+                $('#assignedEmployees').append('<li class="list-group-item"><input type="checkbox" name="AssignedEmployees" value="' + employeeId + '" checked /> ' + employeeName + '</li>');
+                $(this).parent().remove();
+            });
+        });
+
+        // Unassign employees
+        $('#unassignEmployees').click(function () {
+
+            var selectedEmployees = $('#assignedEmployees input:checked');
+
+            // Check if at least one employee is selected for assignment
+            if (selectedEmployees.length === 0) {
+                alert('Please select at least one employee to unassign.');
+                return;  // Exit the function, do not proceed with the assignment
+            }
+
+            $('#assignedEmployees input:checked').each(function () {
+                var employeeId = $(this).val();
+                var employeeName = $(this).parent().text().trim();
+
+                $('#unassignedEmployees').append('<li class="list-group-item"><input type="checkbox" name="UnassignedEmployees" value="' + employeeId + '" /> ' + employeeName + '</li>');
+                $(this).parent().remove();
+            });
+        });
+
+        // Form submission validation
+        $('form').submit(function (e) {
+            var assignedEmployees = $('#assignedEmployees input:checked').length;
+
+            // Check if there are no employees assigned
+            if (assignedEmployees === 0) {
+                alert('Please assign at least one employee.');
+                e.preventDefault();  // Prevent form submission
+            }
+        });
+    });
+</script>

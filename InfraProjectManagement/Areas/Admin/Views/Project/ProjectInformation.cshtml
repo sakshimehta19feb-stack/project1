@@ -1,0 +1,117 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.ProjectAssignViewModel
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Create New Project";
+}
+
+<style>
+    .project-detail-container {
+        padding: 40px;
+        background-color: #f4f7fa;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+        .project-detail-container h2 {
+            margin-bottom: 30px;
+            color: #333;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+    .project-info-card {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+        .project-info-card .row {
+            margin-bottom: 10px;
+        }
+
+            .project-info-card .row .col-md-6 {
+                font-size: 1.1rem;
+                color: #555;
+            }
+
+            .project-info-card .row strong {
+                color: #333;
+            }
+
+            .project-info-card .row span {
+                font-weight: bold;
+                color: #333;
+            }
+
+            .project-info-card .row .col-md-12 {
+                font-size: 1.1rem;
+                color: #555;
+            }
+
+    .card-header {
+        font-weight: 600;
+        color: #333;
+        background-color: #f8f9fa;
+        border-bottom: 2px solid #e0e0e0;
+        padding: 10px 20px;
+    }
+
+    .btn-back {
+        margin-top: 30px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        background-color: #007bff;
+        color: #fff;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+        .btn-back:hover {
+            background-color: #0056b3;
+            transition: background-color 0.3s ease;
+        }
+</style>
+
+<div class="container project-detail-container">
+    <h2>Project Information</h2>
+
+    <!-- Project Info Card -->
+    <div class="project-info-card">
+        @*<div class="card-header">
+            <strong>Project Overview</strong>
+        </div>*@
+        <div class="row">
+            <div class="col-md-6">
+                <strong>Project Name:</strong> <span>@Model.Project.Name</span>
+            </div>
+            <div class="col-md-6">
+                <strong>Start Date:</strong> <span>@Model.Project.StartDate.ToString("dd-MM-yyyy")</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6">
+                <strong>Budget:</strong> <span>@Model.Project.Budget.ToString().Replace(".00", "")</span>
+            </div>
+            <div class="col-md-6">
+                <strong>Initial Amount:</strong> <span>@Model.Project.InitialAmount.ToString().Replace(".00", "")</span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <strong>Total Amount Spend:</strong> <span>@Model.Project.TotalAmountSpend.ToString().Replace(".00","")</span>
+            </div>
+        </div>
+    </div>
+
+ 
+</div>
+
+<!-- Scripts for Bootstrap -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>

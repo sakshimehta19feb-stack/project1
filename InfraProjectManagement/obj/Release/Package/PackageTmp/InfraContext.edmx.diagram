@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="3dd057e235b24e39bd1e2194ba9fcd2a" Name="Diagram1" ZoomLevel="82">
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Categories" Width="1.5" PointX="2.75" PointY="7.875" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Employee_Document" Width="1.5" PointX="6.75" PointY="7.875" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Labour" Width="1.5" PointX="8.75" PointY="1.875" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Project" Width="1.5" PointX="0.75" PointY="9.5" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Project_Assigned" Width="1.5" PointX="3" PointY="4.125" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Role" Width="1.5" PointX="3.75" PointY="0.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_User_Permissions" Width="1.5" PointX="6" PointY="4.125" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_Project_Assigned_Project" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_User_Permissions_Role" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Client_Employee" Width="1.5" PointX="5.25" PointY="12.625" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Nominee" Width="1.5" PointX="9.375" PointY="7.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Heads" Width="1.5" PointX="11.375" PointY="6.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Transaction" Width="1.5" PointX="7.375" PointY="11.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Vendor_Document" Width="1.5" PointX="11.375" PointY="9.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Vendor" Width="1.5" PointX="13.375" PointY="0.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_User" Width="1.5" PointX="0.75" PointY="1" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_Project_Assigned_User" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_User_Permissions_User" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Employee_Bank" Width="1.5" PointX="13.375" PointY="7.75" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_Client" Width="1.5" PointX="3" PointY="11.25" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_tbl_Client_Employee_tbl_Client" />
+        <AssociationConnector Association="InfraProjectManagementModel.FK_tbl_Client_tbl_Client" />
+        <EntityTypeShape EntityType="InfraProjectManagementModel.tbl_ReverseBill" Width="1.5" PointX="9.375" PointY="13.75" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,259 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.VendorModel
+
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Create New Vendor</h2>
+
+@using (Html.BeginForm("Create", "Vendor", FormMethod.Post, new { id = "vendorform", enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="row">
+        <!-- Column 1 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="FirstName">Name</label>
+                @Html.TextBoxFor(model => model.Name, new { @class = "required form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })
+            </div>
+            <div class="form-group">
+                <label for="Phone">Contact Number</label>
+                @Html.TextBoxFor(model => model.Phone, new { @class = "form-control nmbr", maxlength = "10" })
+                @Html.ValidationMessageFor(model => model.Phone, "", new { @class = "text-danger" })
+            </div>
+
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Email">Email</label>
+                @Html.TextBoxFor(model => model.Email, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Email">PAN Card Number</label>
+                @Html.TextBoxFor(model => model.PanNumber, new { @class = "form-control", maxlength = "10" })
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Address Details Section (Separate Block) -->
+    <hr />
+    <h3>Address Details</h3>
+    <div class="row">
+        <!-- Column 1 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Address">Address Line 1</label>
+                @Html.TextBoxFor(model => model.Address, new { @class = " required form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.Address, "", new { @class = "text-danger" })
+            </div>
+            <div class="form-group">
+                <label for="Address">Address Line 2</label>
+                @Html.TextBoxFor(model => model.AddressLine2, new { @class = "form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.AddressLine2, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">Country</label>
+                @Html.TextBoxFor(model => model.Country, new { @class = " required form-control", maxlength = "50" })
+                @Html.ValidationMessageFor(model => model.Country, "", new { @class = "text-danger" })
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Address">State</label>
+                @Html.TextBoxFor(model => model.State, new { @class = " required form-control", maxlength = "50" })
+                @Html.ValidationMessageFor(model => model.State, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">City</label>
+                @Html.TextBoxFor(model => model.City, new { @class = " required form-control", maxlength = "50" })
+                @Html.ValidationMessageFor(model => model.City, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">PinCode</label>
+                @Html.TextBoxFor(model => model.PinCode, new { @class = " required required form-control", maxlength = "10" })
+                @Html.ValidationMessageFor(model => model.PinCode, "", new { @class = "text-danger" })
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Bank Details Section (Separate Block) -->
+    <hr />
+    <h3>Bank Details</h3>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="BankAccountNumber">Bank Account Number</label>
+                @Html.TextBoxFor(model => model.AccountNumber, new { @class = "form-control nmbr", maxlength = "25" })
+                @Html.ValidationMessageFor(model => model.AccountNumber, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="BankName">Bank Name</label>
+                @Html.TextBoxFor(model => model.BankName, new { @class = "form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.BankName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="IFSCCode">IFSC Code</label>
+                @Html.TextBoxFor(model => model.IFCCode, new { @class = "form-control", maxlength = "15" })
+                @Html.ValidationMessageFor(model => model.IFCCode, "", new { @class = "text-danger" })
+            </div>
+        </div>
+    </div>
+
+    <!-- Document Upload Section -->
+    <hr />
+    <h3>Upload Documents</h3>
+    <div class="row" id="document-upload-section">
+        @if (Model.Documents != null && Model.Documents.Count > 0)
+        {
+            foreach (var document in Model.Documents)
+            {
+                <div class="col-md-5 document-upload">
+                    <div class="form-group">
+                        <label for="Document">Current Document</label>
+                        <div class="input-group">
+                            <input type="file" name="documents[]" class="form-control file-input" />
+                            <button type="button" class="btn btn-danger remove-doc">-</button>
+                        </div>
+                        <input type="hidden" name="existingDocumentIds[]" value="@document.Id" />
+                        <a href="@document.DocumentPath" target="_blank">Download Existing Document</a>
+                    </div>
+                </div>
+            }
+        }
+        <div class="col-md-5 document-upload">
+            <div class="form-group">
+                <label for="Document">Select Document</label>
+                <div class="input-group">
+                    <input type="file" name="documents[]" class="form-control file-input" />
+                    <button type="button" id="addDocumentBtn" class="btn btn-success">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <hr />
+    <h3>Vendor Status</h3>
+    <div class="col-md-6">
+        <div class="form-group">
+            <label for="IsStatus">Status</label>
+            @Html.CheckBoxFor(model => model.IsStatus)
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">@ViewBag.Button</button>
+    <a href="@Url.Action("Index", "Vendor")" class="btn btn-secondary">Cancel</a>
+
+    @Html.HiddenFor(m => m.Id)
+    @Html.HiddenFor(m => m.FileName)
+}
+<style>
+    / Flexbox container for document inputs /
+    .input-group {
+        display: flex;
+        align-items: center;
+        / Vertically center input and button / justify-content: space-between;
+        / Ensure input and button are spaced apart /
+    }
+
+    / Ensure file input takes available space /
+    .file-input {
+        flex: 1;
+        / Input takes all available space / margin-right: 10px;
+        / Add space between input and button /
+    }
+
+    / Styling for the buttons /
+    .remove-doc, #addDocumentBtn {
+        padding: 8px 15px;
+        font-size: 18px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        / Prevent buttons from shrinking /
+    }
+
+    / Keep remove button next to input, vertically aligned /
+    .remove-doc {
+        margin-left: 10px;
+        / Add space between the input and the button /
+    }
+
+    / Adjust the size of the "+" button in the add document section /
+    #addDocumentBtn {
+        width: auto;
+        / Ensure the + button only takes necessary width / margin-left: 10px;
+        / Space between input and button /
+    }
+
+    / Ensure no unwanted margin on form-group /
+    .form-group {
+        margin-bottom: 0;
+    }
+
+    .form-control {
+        margin-bottom: 5px;
+        / Reduce bottom margin on input fields /
+    }
+</style>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        // Add new document upload field when "+" button is clicked
+        $('#addDocumentBtn').click(function () {
+            var newField = `
+                       <div class="col-md-5 document-upload">
+                        <div class="form-group">
+                            <label for="Document">Select Document</label>
+                            <div class="input-group">
+                                <input type="file" name="documents[]" class="form-control" />
+                                <button type="button" class="btn btn-danger remove-doc">-</button>
+                            </div>
+                        </div>
+                    </div>
+                    `;
+            $('#document-upload-section').append(newField);
+        });
+
+        // Remove document upload field when "-" button is clicked
+        $(document).on('click', '.remove-doc', function () {
+            $(this).closest('.document-upload').remove();
+        });
+
+        $('.nmbr').keypress(function (e) {
+            var charCode = (e.which) ? e.which : event.keyCode
+            if (String.fromCharCode(charCode).match(/[^0-9]/g))
+                return false;
+        });
+    });
+    //var $jq = jQuery.noConflict();
+    //$jq(document).ready(function () {
+    //    // Ensure form validation is triggered
+    //    console.log("Document is ready! Form validation initialized.");
+    //    $jq("#empform").validate();
+    //});
+</script>

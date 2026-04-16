@@ -1,0 +1,131 @@
+﻿@model List<InfraProjectManagement.Areas.Admin.Models.ReverseBillModel>
+@using InfraProjectManagement.Areas.Admin.Models
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Bill List";
+    HttpCookie authCookie = Request.Cookies[FormsAuthentication.FormsCookieName];
+    var roleId = "";
+    if (authCookie != null)
+    {
+        FormsAuthenticationTicket authTicket = FormsAuthentication.Decrypt(authCookie.Value);
+        var userData = authTicket.UserData.Split(',');
+        roleId = userData.Length > 1 ? userData[1] : string.Empty;
+    }
+}
+@if (!string.IsNullOrEmpty(roleId) && Convert.ToInt32(roleId) != Convert.ToInt32(Enums.Roles.Admin) &&
+    Convert.ToInt32(roleId) != Convert.ToInt32(Enums.Roles.Manager))
+{
+    <a href="@Url.Action("UploadBill", "ReverseBill", new { transId = Request.QueryString["transId"], pid = Request.QueryString["pid"] })" class="btn btn-success mb-3">Add New Bill</a>
+}
+
+<table id="itemTable" class="table table-bordered" width="100%" cellspacing="0">
+    <thead>
+        <tr>
+            <th>Bill Amount</th>
+            <th>Submitted Date</th>
+            <th>Submitted Bill Status</th>
+            @if (!string.IsNullOrEmpty(roleId) && (Convert.ToInt32(roleId) == Convert.ToInt32(Enums.Roles.Admin) ||
+                 Convert.ToInt32(roleId) == Convert.ToInt32(Enums.Roles.Manager)))
+            {
+                <th>Action</th>
+            }
+           
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Amount.ToString().Replace(".00", "")</td>
+                    <td>@(item.SubmittedDate?.ToString("dd-MM-yyyy") ?? "-")</td>
+
+                    @if (!string.IsNullOrEmpty(roleId) && (Convert.ToInt32(roleId) == Convert.ToInt32(Enums.Roles.Admin) ||
+                         Convert.ToInt32(roleId) == Convert.ToInt32(Enums.Roles.Manager)))
+                    {
+                        <td>
+                            <select class="form-control status-dropdown" data-project-id="@item.Id">
+                                <option value="1" @(item.BillStatus == "Approved" ? "selected" : "")>Approved</option>
+                                <option value="2" @(item.BillStatus == "Submitted for Approval" ? "selected" : "")>Submitted for Approval</option>
+                                <option value="3" @(item.BillStatus == "Rejected" ? "selected" : "")>Rejected</option>
+                            </select>
+                        </td>
+                        <td>
+                            @if (!string.IsNullOrEmpty(item.FileUploaded))
+                            {
+                                <button class="btn btn-primary view-image" data-image-url="@item.FileUploaded">View Bill</button>
+                            }
+                        </td>
+                    }
+                    else
+                    {
+
+                        <td>@item.BillStatus</td>
+                    }
+                </tr>
+            }
+        }
+    </tbody>
+</table>
+
+<!-- Image Modal -->
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="imageModalLabel">View Uploaded Bill</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center">
+                <img id="modalImage" src="" class="img-fluid" />
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    td {
+        width: 25%;
+    }
+</style>
+<link href="https://cdn.datatables.net/1.12.1/css/jquery.dataTables.min.css" rel="stylesheet" />
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.12.1/js/jquery.dataTables.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.0/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $('#itemTable').DataTable();
+
+        $(document).on("click", ".view-image", function () {
+            let imageUrl = $(this).data("image-url");
+            $("#modalImage").attr("src", imageUrl);
+            $("#imageModal").modal("show");
+        });
+
+            $('.status-dropdown').change(function () {
+                var projectId = $(this).data('project-id');
+                var newStatus = $(this).val();
+                $.ajax({
+                    url: '@Url.Action("UpdateStatus", "ReverseBill")',
+                    type: 'POST',
+                    data: {
+                        transId: projectId,
+                        status: newStatus
+                    },
+                    success: function (response) {
+                        if (response.success) {
+                            alert(response.message);  
+                        } else {
+                            alert('Error: ' + response.message); 
+                        }
+                    },
+                    error: function () {
+                        alert('There was an error updating the status.');
+                    }
+                });
+            });
+    });
+</script>

@@ -1,0 +1,72 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.ReverseBillModel
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Upload Bill Detail";
+}
+
+<h2>Upload Bill</h2>
+
+@if (ViewBag.Message != null)
+{
+    <div class="alert alert-success">@ViewBag.Message</div>
+}
+
+@using (Html.BeginForm("UploadBill", "ReverseBill", FormMethod.Post, new { id = "billform", enctype = "multipart/form-data" }))
+{
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Amount">Bill Amount</label>
+                @Html.TextBoxFor(m => m.Amount, new { @class = "form-control", maxlength = "10" })
+                @Html.ValidationMessageFor(m => m.Amount, "", new { @class = "text-danger" })
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Description">Description</label>
+                @Html.TextBoxFor(m => m.Description, new { @class = "form-control" })
+                @Html.ValidationMessageFor(m => m.Description, "", new { @class = "text-danger",maxlength = "100" })
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="BillFile">Bill Uploaded</label>
+                <input type="file" name="Image" class="form-control" accept="image/*" />
+                <span id="image-error" class="text-danger" style="display:none;">This field is required.</span>
+                @if (Model !=null && !string.IsNullOrEmpty(Model.FileUploaded))
+                {
+                    <img src="@Model.FileUploaded" width="100px" height="100px" />
+                }
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">@ViewBag.Button</button>
+    @Html.HiddenFor(m => m.TransactionId)
+    @Html.HiddenFor(m => m.Id)
+    @Html.HiddenFor(m => m.FileUploaded)
+    @Html.HiddenFor(m => m.UserId)
+    @Html.HiddenFor(m => m.ProjectId)
+}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+<script>
+    $(document).ready(function () {
+        $('#billform').submit(function (event) {
+            var fileInput = $('input[name="Image"]');
+            var errorSpan = $('#image-error');
+            if (fileInput.val() === '' && '@Model.FileUploaded'==='') {
+                event.preventDefault();
+                errorSpan.show();
+            } else {
+                errorSpan.hide();
+            }
+        });
+    });
+</script>

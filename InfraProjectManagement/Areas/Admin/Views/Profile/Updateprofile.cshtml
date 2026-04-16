@@ -1,0 +1,127 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.ProfileUpdateModel
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Update Psrofile</h2>
+@using (Html.BeginForm("Updateprofile", "Profile", FormMethod.Post, new { id = "empform", enctype = "multipart/form-data" }))
+{
+    <!-- Hidden Field for UserId -->
+    @Html.HiddenFor(model => model.Id)
+    @Html.AntiForgeryToken()
+
+   
+    <div class="row">
+        <!-- Column 1 -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="FirstName">First Name</label>
+                @Html.TextBoxFor(model => model.FirstName, new { @class = "required form-control" })
+                @Html.ValidationMessageFor(model => model.FirstName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="LastName">Last Name</label>
+                @Html.TextBoxFor(model => model.LastName, new { @class = "required form-control" })
+                @Html.ValidationMessageFor(model => model.LastName, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Gender">Gender</label>
+                @Html.DropDownListFor(model => model.Gender, new List<SelectListItem>
+                {
+                    new SelectListItem { Text = "Male", Value = "Male" },
+                    new SelectListItem { Text = "Female", Value = "Female" }
+                }, "Select Gender", new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Gender, "", new { @class = "text-danger" })
+            </div>
+
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="col-md-6">
+
+            <div class="form-group">
+                <label for="Phone">Phone</label>
+                @Html.TextBoxFor(model => model.Phone, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Phone, "", new { @class = "text-danger" })
+            </div>
+
+
+            <div class="form-group">
+                <label for="Address">Address Line1</label>
+                @Html.TextBoxFor(model => model.Address, new { @class = " required form-control", maxlength = "100" })
+                @Html.ValidationMessageFor(model => model.Address, "", new { @class = "text-danger" })
+            </div>
+            <div class="form-group">
+                <label for="Address">Address Line2</label>
+                @Html.TextBoxFor(model => model.AddressLine2, new { @class = "form-control", maxlength = "100" })
+            </div>
+
+
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Email">PAN Card Number</label>
+                @Html.TextBoxFor(model => model.PanNumber, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.PanNumber, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Email">Email</label>
+                @Html.TextBoxFor(model => model.Email, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">Country</label>
+                @Html.TextBoxFor(model => model.Country, new { @class = " required form-control" })
+                @Html.ValidationMessageFor(model => model.Country, "", new { @class = "text-danger" })
+            </div>
+
+
+        </div>
+
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Address">State</label>
+                @Html.TextBoxFor(model => model.State, new { @class = " required form-control" })
+                @Html.ValidationMessageFor(model => model.State, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">City</label>
+                @Html.TextBoxFor(model => model.City, new { @class = " required form-control" })
+                @Html.ValidationMessageFor(model => model.City, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="form-group">
+                <label for="Address">PinCode</label>
+                @Html.TextBoxFor(model => model.PinCode, new { @class = " required required form-control", maxlength = "8" })
+                @Html.ValidationMessageFor(model => model.PinCode, "", new { @class = "text-danger" })
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <button type="submit" class="btn btn-primary">Update</button>
+
+}
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
+
+

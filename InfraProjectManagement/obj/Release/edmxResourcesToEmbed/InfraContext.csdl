@@ -1,0 +1,418 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="InfraProjectManagementModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="InfraProjectManagementEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="tbl_Categories" EntityType="InfraProjectManagementModel.tbl_Categories" />
+    <EntitySet Name="tbl_Employee_Document" EntityType="InfraProjectManagementModel.tbl_Employee_Document" />
+    <EntitySet Name="tbl_Labour" EntityType="InfraProjectManagementModel.tbl_Labour" />
+    <EntitySet Name="tbl_Project" EntityType="InfraProjectManagementModel.tbl_Project" />
+    <EntitySet Name="tbl_Project_Assigned" EntityType="InfraProjectManagementModel.tbl_Project_Assigned" />
+    <EntitySet Name="tbl_Role" EntityType="InfraProjectManagementModel.tbl_Role" />
+    <EntitySet Name="tbl_User_Permissions" EntityType="InfraProjectManagementModel.tbl_User_Permissions" />
+    <AssociationSet Name="FK_Project_Assigned_Project" Association="InfraProjectManagementModel.FK_Project_Assigned_Project">
+      <End Role="tbl_Project" EntitySet="tbl_Project" />
+      <End Role="tbl_Project_Assigned" EntitySet="tbl_Project_Assigned" />
+    </AssociationSet>
+    <AssociationSet Name="FK_User_Permissions_Role" Association="InfraProjectManagementModel.FK_User_Permissions_Role">
+      <End Role="tbl_Role" EntitySet="tbl_Role" />
+      <End Role="tbl_User_Permissions" EntitySet="tbl_User_Permissions" />
+    </AssociationSet>
+    <EntitySet Name="tbl_Client_Employee" EntityType="InfraProjectManagementModel.tbl_Client_Employee" />
+    <EntitySet Name="tbl_Nominee" EntityType="InfraProjectManagementModel.tbl_Nominee" />
+    <EntitySet Name="tbl_Heads" EntityType="InfraProjectManagementModel.tbl_Heads" />
+    <EntitySet Name="tbl_Transaction" EntityType="InfraProjectManagementModel.tbl_Transaction" />
+    <EntitySet Name="tbl_Vendor_Document" EntityType="InfraProjectManagementModel.tbl_Vendor_Document" />
+    <EntitySet Name="tbl_Vendor" EntityType="InfraProjectManagementModel.tbl_Vendor" />
+    <EntitySet Name="tbl_User" EntityType="InfraProjectManagementModel.tbl_User" />
+    <AssociationSet Name="FK_Project_Assigned_User" Association="InfraProjectManagementModel.FK_Project_Assigned_User">
+      <End Role="tbl_User" EntitySet="tbl_User" />
+      <End Role="tbl_Project_Assigned" EntitySet="tbl_Project_Assigned" />
+    </AssociationSet>
+    <AssociationSet Name="FK_User_Permissions_User" Association="InfraProjectManagementModel.FK_User_Permissions_User">
+      <End Role="tbl_User" EntitySet="tbl_User" />
+      <End Role="tbl_User_Permissions" EntitySet="tbl_User_Permissions" />
+    </AssociationSet>
+    <EntitySet Name="tbl_Employee_Bank" EntityType="InfraProjectManagementModel.tbl_Employee_Bank" />
+    <EntitySet Name="tbl_Client" EntityType="InfraProjectManagementModel.tbl_Client" />
+    <AssociationSet Name="FK_tbl_Client_Employee_tbl_Client" Association="InfraProjectManagementModel.FK_tbl_Client_Employee_tbl_Client">
+      <End Role="tbl_Client" EntitySet="tbl_Client" />
+      <End Role="tbl_Client_Employee" EntitySet="tbl_Client_Employee" />
+    </AssociationSet>
+    <AssociationSet Name="FK_tbl_Client_tbl_Client" Association="InfraProjectManagementModel.FK_tbl_Client_tbl_Client">
+      <End Role="tbl_Project" EntitySet="tbl_Project" />
+      <End Role="tbl_Client" EntitySet="tbl_Client" />
+    </AssociationSet>
+    <EntitySet Name="tbl_ReverseBill" EntityType="InfraProjectManagementModel.tbl_ReverseBill" />
+  </EntityContainer>
+  <EntityType Name="tbl_Categories">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="IsStatus" Type="Boolean" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModiofiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+  </EntityType>
+  <EntityType Name="tbl_Employee_Document">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="DcoumentName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="DocumentPath" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="Int32" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifyBy" Type="Int32" />
+    <Property Name="ModifyDate" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="tbl_Labour">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="FirstName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="LastName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Dob" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Gender" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Phone" Type="Int32" Nullable="false" />
+    <Property Name="Email" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="DateOfJoining" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="FileName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Password" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="IsStatus" Type="Boolean" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+  </EntityType>
+  <EntityType Name="tbl_Project">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Description" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="StartDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="EndDate" Type="DateTime" Precision="3" />
+    <Property Name="ProjectStatus" Type="Int32" Nullable="false" />
+    <Property Name="Budget" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="InitialAmount" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="Priority" Type="Int32" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+    <Property Name="IsStatus" Type="Boolean" />
+    <NavigationProperty Name="tbl_Project_Assigned" Relationship="InfraProjectManagementModel.FK_Project_Assigned_Project" FromRole="tbl_Project" ToRole="tbl_Project_Assigned" />
+    <NavigationProperty Name="tbl_Client" Relationship="InfraProjectManagementModel.FK_tbl_Client_tbl_Client" FromRole="tbl_Project" ToRole="tbl_Client" />
+  </EntityType>
+  <EntityType Name="tbl_Project_Assigned">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProjectId" Type="Int32" Nullable="false" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+    <NavigationProperty Name="tbl_Project" Relationship="InfraProjectManagementModel.FK_Project_Assigned_Project" FromRole="tbl_Project_Assigned" ToRole="tbl_Project" />
+    <NavigationProperty Name="tbl_User" Relationship="InfraProjectManagementModel.FK_Project_Assigned_User" FromRole="tbl_Project_Assigned" ToRole="tbl_User" />
+  </EntityType>
+  <EntityType Name="tbl_Role">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="tbl_User_Permissions" Relationship="InfraProjectManagementModel.FK_User_Permissions_Role" FromRole="tbl_Role" ToRole="tbl_User_Permissions" />
+  </EntityType>
+  <EntityType Name="tbl_User_Permissions">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="RoleId" Type="Int32" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Boolean" Nullable="false" />
+    <Property Name="ModiofiedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="ModifiedBy" Type="Boolean" Nullable="false" />
+    <NavigationProperty Name="tbl_Role" Relationship="InfraProjectManagementModel.FK_User_Permissions_Role" FromRole="tbl_User_Permissions" ToRole="tbl_Role" />
+    <NavigationProperty Name="tbl_User" Relationship="InfraProjectManagementModel.FK_User_Permissions_User" FromRole="tbl_User_Permissions" ToRole="tbl_User" />
+  </EntityType>
+  <Association Name="FK_Project_Assigned_Project">
+    <End Type="InfraProjectManagementModel.tbl_Project" Role="tbl_Project" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_Project_Assigned" Role="tbl_Project_Assigned" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_Project">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_Project_Assigned">
+        <PropertyRef Name="ProjectId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_User_Permissions_Role">
+    <End Type="InfraProjectManagementModel.tbl_Role" Role="tbl_Role" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_User_Permissions" Role="tbl_User_Permissions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_Role">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_User_Permissions">
+        <PropertyRef Name="RoleId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="tbl_Client_Employee">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ClientId" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Designation" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MobileNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="tbl_Client" Relationship="InfraProjectManagementModel.FK_tbl_Client_Employee_tbl_Client" FromRole="tbl_Client_Employee" ToRole="tbl_Client" />
+  </EntityType>
+  <EntityType Name="tbl_Nominee">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="ContactNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Relation" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="Int32" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifyBy" Type="Int32" />
+    <Property Name="ModifyDate" Type="DateTime" Precision="3" />
+    <Property Name="UserId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="tbl_Heads">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="HeadName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbl_Transaction">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserId" Type="Int32" />
+    <Property Name="ProjectId" Type="Int32" />
+    <Property Name="Amount" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="VoucherDate" Type="DateTime" Precision="3" />
+    <Property Name="HeadId" Type="Int32" />
+    <Property Name="TransactionType" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Description" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="CreadedBy" Type="Int32" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="PaymentMode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BillNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="IGST" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CGST" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="VendorId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="tbl_Vendor_Document">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="VendorId" Type="Int32" Nullable="false" />
+    <Property Name="DcoumentName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="DocumentPath" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="Int32" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifyBy" Type="Int32" />
+    <Property Name="ModifyDate" Type="DateTime" Precision="3" />
+    <Property Name="ProjectId" Type="Int32" />
+  </EntityType>
+  <EntityType Name="tbl_Vendor">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Type" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Gender" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Phone" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Email" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Url" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Cost" Type="Int32" />
+    <Property Name="Photo" Type="String" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Name="AdharNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="PanNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BankName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="AccountNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="IFCCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Comments" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="IsStatus" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+    <Property Name="Address2" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="City" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="State" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="County" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Pincode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+  </EntityType>
+  <EntityType Name="tbl_User">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="FirstName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="LastName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Dob" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Gender" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Phone" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="DateOfJoining" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Photo" Type="String" MaxLength="250" FixedLength="false" Unicode="false" />
+    <Property Name="Password" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="IsStatus" Type="Boolean" Nullable="false" />
+    <Property Name="IsDeleted" Type="Boolean" Nullable="false" />
+    <Property Name="CreatedDate" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="CreatedBy" Type="Int32" Nullable="false" />
+    <Property Name="ModifiedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifiedBy" Type="Int32" />
+    <Property Name="Experience" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="AdharNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="PanNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="DateOfRelieving" Type="DateTime" Precision="3" />
+    <Property Name="ProbationPeriod" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="RoleId" Type="Int32" />
+    <Property Name="DailyWages" Type="Boolean" />
+    <Property Name="Address2" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="City" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="State" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Pincode" Type="Int32" />
+    <Property Name="Country" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="tbl_Project_Assigned" Relationship="InfraProjectManagementModel.FK_Project_Assigned_User" FromRole="tbl_User" ToRole="tbl_Project_Assigned" />
+    <NavigationProperty Name="tbl_User_Permissions" Relationship="InfraProjectManagementModel.FK_User_Permissions_User" FromRole="tbl_User" ToRole="tbl_User_Permissions" />
+  </EntityType>
+  <Association Name="FK_Project_Assigned_User">
+    <End Type="InfraProjectManagementModel.tbl_User" Role="tbl_User" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_Project_Assigned" Role="tbl_Project_Assigned" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_User">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_Project_Assigned">
+        <PropertyRef Name="UserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_User_Permissions_User">
+    <End Type="InfraProjectManagementModel.tbl_User" Role="tbl_User" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_User_Permissions" Role="tbl_User_Permissions" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_User">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_User_Permissions">
+        <PropertyRef Name="UserId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="tbl_Employee_Bank">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="AccountNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="BankName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="IFCCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="UPINumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="Int32" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifyBy" Type="Int32" />
+    <Property Name="ModifyDate" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="tbl_Client">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProjectId" Type="Int32" Nullable="false" />
+    <Property Name="Name" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="false" />
+    <Property Name="Address" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="MobileNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="GSTNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="PanNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="CreatedBy" Type="Int32" />
+    <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+    <Property Name="ModifyBy" Type="Int32" />
+    <Property Name="ModifyDate" Type="DateTime" Precision="3" />
+    <Property Name="Address2" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="City" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="State" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Pincode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Country" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="LandlineNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="tbl_Client_Employee" Relationship="InfraProjectManagementModel.FK_tbl_Client_Employee_tbl_Client" FromRole="tbl_Client" ToRole="tbl_Client_Employee" />
+    <NavigationProperty Name="tbl_Project" Relationship="InfraProjectManagementModel.FK_tbl_Client_tbl_Client" FromRole="tbl_Client" ToRole="tbl_Project" />
+  </EntityType>
+  <Association Name="FK_tbl_Client_Employee_tbl_Client">
+    <End Type="InfraProjectManagementModel.tbl_Client" Role="tbl_Client" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_Client_Employee" Role="tbl_Client_Employee" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_Client">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_Client_Employee">
+        <PropertyRef Name="ClientId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_tbl_Client_tbl_Client">
+    <End Type="InfraProjectManagementModel.tbl_Project" Role="tbl_Project" Multiplicity="1" />
+    <End Type="InfraProjectManagementModel.tbl_Client" Role="tbl_Client" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="tbl_Project">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="tbl_Client">
+        <PropertyRef Name="ProjectId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="tbl_ReverseBill">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserId" Type="Int32" Nullable="false" />
+    <Property Name="ProjectId" Type="Int32" Nullable="false" />
+    <Property Name="TransactionId" Type="Int32" Nullable="false" />
+    <Property Name="Amount" Type="Decimal" Precision="18" Scale="2" />
+    <Property Name="SubmittedDate" Type="DateTime" Precision="3" />
+    <Property Name="ApprovedBy" Type="Int32" />
+    <Property Name="ApprovedDate" Type="DateTime" Precision="3" />
+    <Property Name="FileUpploaded" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+    <Property Name="IsApprove" Type="Int32" />
+    <Property Name="Description" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+  </EntityType>
+</Schema>

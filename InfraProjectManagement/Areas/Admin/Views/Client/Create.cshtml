@@ -1,0 +1,153 @@
+﻿@model InfraProjectManagement.Areas.Admin.Models.ClientModel
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Create Client";
+}
+<style>
+    .input-group {
+        display: flex;
+        align-items: center;
+    }
+
+    .input-group-addon {
+        padding: 0.375rem 0.75rem;
+        background-color: #f7f7f7;
+        border: 1px solid #ccc;
+        border-right: none;
+        font-size: 1rem;
+    }
+</style>
+<h2>Client Details</h2>
+
+@using (Html.BeginForm("Create", "Client", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="row">
+        <!-- First Column -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Name">Company Name</label>
+                @Html.TextBoxFor(model => model.Name, new { @class = "form-control", placeholder = "Company Name" })
+                @Html.ValidationMessageFor(model => model.Name)
+            </div>
+
+            <div class="form-group">
+                <label for="Address">Address</label>
+                @Html.TextBoxFor(model => model.Address, new { @class = "form-control", placeholder = "Address" })
+                @Html.ValidationMessageFor(model => model.Address)
+            </div>
+
+            <div class="form-group input-group">
+                <label for="Mobile">Mobile Number</label>
+                <span class="input-group-addon">+91</span>
+                @Html.TextBoxFor(model => model.MobileNumber, new { @class = "form-control", placeholder = "Mobile Number" })
+                @Html.ValidationMessageFor(model => model.MobileNumber)
+            </div>
+        </div>
+
+        <!-- Second Column -->
+        <div class="col-md-6">
+            <div class="form-group">
+                <label for="Email">Email</label>
+                @Html.TextBoxFor(model => model.Email, new { @class = "form-control", placeholder = "Email" })
+            </div>
+
+            <div class="form-group">
+                <label for="GSTNumber">GST Number</label>
+                @Html.TextBoxFor(model => model.GSTNumber, new { @class = "form-control", placeholder = "GST Number" })
+            </div>
+
+            <div class="form-group">
+                <label for="PanNumber">PAN Number</label>
+                @Html.TextBoxFor(model => model.PanNumber, new { @class = "form-control", placeholder = "PAN Number" })
+            </div>
+        </div>
+    </div>
+    <hr />
+
+    <h2>Contact Person</h2>
+
+    <!-- Dynamic Name, Designation, Mobile -->
+    <div class="form-group" id="dynamicFields">
+        <!-- Container for dynamic rows -->
+
+        <div id="fieldsContainer">
+            <div class="row" id="fieldRow1">
+                <div class="col-md-3">
+                    <input type="text" name="NameList[]" class="form-control" placeholder="Name" />
+                </div>
+                <div class="col-md-3">
+                    <input type="text" name="DesignationList[]" class="form-control" placeholder="Designation" />
+                </div>
+                <div class="col-md-3">
+                    <input type="text" name="MobileList[]" class="form-control" placeholder="Mobile Number" />
+                </div>
+                <div class="col-md-1 mt-1">
+                    <button type="button" class="btn btn-success" onclick="addField()">+</button>
+                </div>
+            </div>
+
+            @for (int i = 0; i < Model.NameList.Count; i++)
+            {
+                if (!string.IsNullOrEmpty(Model.NameList[i]))
+                {
+                    <div class="row">
+                        <div class="col-md-3">
+                            <input type="text" name="NameList[]" class="form-control" value="@Model.NameList[i]" />
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" name="DesignationList[]" class="form-control" value="@Model.DesignationList[i]" />
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" name="MobileList[]" class="form-control" value="@Model.MobileList[i]" />
+                        </div>
+                        <div class="col-md-1 mt-2">
+                            <button type="button" class="btn btn-danger" onclick="removeField(this)">-</button>
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">@ViewBag.Button</button>
+    @Html.HiddenFor(x => x.ProjectId)
+    @Html.HiddenFor(x => x.command)
+}
+
+<script>
+    // Function to add a new set of fields
+    function addField() {
+        var newFieldRow = $('<div class="row"></div>');
+
+        // Add input fields for Name, Designation, Mobile Number
+        newFieldRow.append(`
+                    <div class="col-md-3">
+                        <input type="text" name="NameList[]" class="form-control" placeholder="Name" />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="text" name="DesignationList[]" class="form-control" placeholder="Designation" />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="text" name="MobileList[]" class="form-control" placeholder="Mobile Number" />
+                    </div>
+                    <div class="col-md-1 mt-2">
+                        <button type="button" class="btn btn-danger" onclick="removeField(this)">-</button>
+                    </div>
+                `);
+
+        // Append the new row to the container
+        $('#fieldsContainer').append(newFieldRow);
+    }
+
+    // Function to remove a set of fields
+    function removeField(button) {
+        $(button).closest('.row').remove();
+    }
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/4.0.0/jquery.validate.unobtrusive.min.js"></script>
